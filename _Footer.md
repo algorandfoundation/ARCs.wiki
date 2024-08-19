@@ -1,0 +1,1 @@
+[NFT Guideline](https://github.com/algorandfoundation/ARCs/wiki/NFT-Guideline)
